@@ -34,4 +34,18 @@ ip addr
 
 <img width="490" height="242" alt="1meta-ip" src="https://github.com/user-attachments/assets/558e9077-ffa0-47fc-81fd-adbaa635970e" />
 
+## 5. Host Discovery Scan
+
+Command:
+
+nmap -sn 192.168.72.130
+
+Purpose: To check whether the target host is active.
+<img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/2b11f537-d3d8-407a-951d-54e38f0532ce" />
+
+![Uploading 3 host-discovery.png…]()
+
+
+
+
 
