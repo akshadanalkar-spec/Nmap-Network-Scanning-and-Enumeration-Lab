@@ -50,7 +50,7 @@ The main purpose of this project is to gain practical knowledge of network scann
 
 **Command:**
 
-`nmap -p- 192.168.72.130`
+`nmap -p- 192.168.91.129`
 
 **Purpose:** To scan TCP ports and identify open ports.
 
