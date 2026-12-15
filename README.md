@@ -7,7 +7,7 @@ This project demonstrates different Nmap scanning techniques using Kali Linux an
 
 The main purpose of this project is to gain practical knowledge of network scanning, understand exposed services, and learn basic security assessment techniques in an authorized environment.
 
-##objective
+## objective
 - to understand Nmap scanning techniques.
 - to discover active hosts.
 - to identify open ports.
