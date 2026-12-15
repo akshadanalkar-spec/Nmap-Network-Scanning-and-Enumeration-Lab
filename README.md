@@ -25,5 +25,9 @@ The main purpose of this project is to gain practical knowledge of network scann
 | VMware | Virtual machine environment |
 | Terminal | Execute commands |
 
-## 4.Lab Setup and Target Identification
+## 4. Lab Setup and Target Identification
+Target IP Address: 192.168.91.129
+Command:
+ip addr<img width="490" height="242" alt="1meta-ip" src="https://github.com/user-attachments/assets/558e9077-ffa0-47fc-81fd-adbaa635970e" />
+
 
