@@ -26,21 +26,21 @@ The main purpose of this project is to gain practical knowledge of network scann
 | Terminal | Execute commands |
 
 ## 4. Lab Setup and Target Identification
-Target IP Address: 192.168.91.129
+**Target IP Address:** 1`92.168.91.129`
 
-Command:
+**Command:**
 
-ip addr
+`ip addr`
 
 <img width="490" height="242" alt="1meta-ip" src="https://github.com/user-attachments/assets/558e9077-ffa0-47fc-81fd-adbaa635970e" />
 
 ## 5. Host Discovery Scan
 
-Command:
+**Command:**
 
-nmap -sn 192.168.72.130
+`nmap -sn 192.168.91.129`
 
-Purpose: To check whether the target host is active.
+**Purpose:** To check whether the target host is active.
 
 <img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/382bb1da-4c6b-4840-a8e6-6d30ca04e022" />
 
@@ -48,9 +48,9 @@ Purpose: To check whether the target host is active.
 
 ## 6. Port Scanning
 
-Command:
+**Command:**
 
-nmap -p- 192.168.72.130
+`nmap -p- 192.168.72.130`
 
 **Purpose:** To scan TCP ports and identify open ports.
 
