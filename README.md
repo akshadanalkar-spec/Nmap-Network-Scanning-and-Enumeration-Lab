@@ -44,7 +44,40 @@ Purpose: To check whether the target host is active.
 
 <img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/2b11f537-d3d8-407a-951d-54e38f0532ce" />
 
+
 <img width="418" height="91" alt="3 host-discovery" src="https://github.com/user-attachments/assets/39620310-ded4-4ffe-bb4e-811190d2e2da" />
+
+## 6. Port Scanning
+
+Command:
+
+nmap -p- 192.168.72.130
+
+Purpose: To scan all TCP ports and identify open ports.
+
+## 5. Port Scanning Results
+
+**Purpose:** To scan TCP ports and identify open ports.
+
+| Port | Common Service |
+|---|---|
+| 21 | FTP |
+| 22 | SSH |
+| 23 | Telnet |
+| 25 | SMTP |
+| 80 | HTTP |
+| 445 | SMB |
+| 3306 | MySQL |
+
+These are common examples; actual results may differ.
+
+<img width="815" height="308" alt="4 port san ip target" src="https://github.com/user-attachments/assets/bbbf79ea-8cd5-4fd4-8567-2615d78983df" />
+
+<img width="304" height="62" alt="5 sn port scan" src="https://github.com/user-attachments/assets/ca367b77-a5f5-4408-ab9c-f7afe1e8d6cb" />
+
+
+
+
 
 
 
