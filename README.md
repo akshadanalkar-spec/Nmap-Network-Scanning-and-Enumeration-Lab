@@ -1,13 +1,13 @@
 # Nmap-Network-Scanning-and-Enumeration-Lab
 
-## introduction
+## 1.introduction
 Nmap (Network Mapper) is an open-source tool used for network discovery and security auditing. It helps identify active hosts, open ports, running services, service versions, and operating systems.
 
 This project demonstrates different Nmap scanning techniques using Kali Linux and Metasploitable 2 in a virtual lab environment. It includes Host Discovery, Port Scanning, Service and Version Detection, OS Detection, Vulnerability Scanning, and Aggressive Scanning.
 
 The main purpose of this project is to gain practical knowledge of network scanning, understand exposed services, and learn basic security assessment techniques in an authorized environment.
 
-## objective
+## 2.objective
 - To understand Nmap scanning techniques.
 - To discover active hosts.
 - To identify open ports.
@@ -15,8 +15,7 @@ The main purpose of this project is to gain practical knowledge of network scann
 - To perform vulnerability scanning.
 - To analyze scan results.
 
- ## Tools and Technologies Used
-## 3. Tools and Technologies Used
+## 3.Tools and Technologies Used
 
 | Tool | Purpose |
 |---|---|
@@ -25,4 +24,6 @@ The main purpose of this project is to gain practical knowledge of network scann
 | Metasploitable 2 | Lab target |
 | VMware | Virtual machine environment |
 | Terminal | Execute commands |
+
+## 4.Lab Setup and Target Identification
 
