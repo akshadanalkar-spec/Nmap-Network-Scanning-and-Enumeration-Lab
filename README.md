@@ -42,9 +42,9 @@ nmap -sn 192.168.72.130
 
 Purpose: To check whether the target host is active.
 
-<img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/2b11f537-d3d8-407a-951d-54e38f0532ce" />
+<img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/382bb1da-4c6b-4840-a8e6-6d30ca04e022" />
 
-<img width="418" height="91" alt="3 host-discovery" src="https://github.com/user-attachments/assets/39620310-ded4-4ffe-bb4e-811190d2e2da" />
+<img width="418" height="91" alt="3 host-discovery" src="https://github.com/user-attachments/assets/21a28384-5209-4df8-95c8-3fbd2f666a05" />
 
 ## 6. Port Scanning
 
@@ -66,10 +66,9 @@ nmap -p- 192.168.72.130
 
 These are common examples; actual results may differ.
 
-<img width="815" height="308" alt="4 port san ip target" src="https://github.com/user-attachments/assets/bbbf79ea-8cd5-4fd4-8567-2615d78983df" />
+<img width="815" height="308" alt="4 port san ip target" src="https://github.com/user-attachments/assets/1849515b-de1a-45c3-9150-3fc120c6fd6b" />
 
-<img width="304" height="62" alt="5 sn port scan" src="https://github.com/user-attachments/assets/ca367b77-a5f5-4408-ab9c-f7afe1e8d6cb" />
-
+<img width="304" height="62" alt="5 sn port scan" src="https://github.com/user-attachments/assets/9eed48a6-3a7b-4b64-821d-1d9d2ee3f3ca" />
 
 ## 7. Service and Version Detection
 
@@ -83,9 +82,9 @@ These are common examples; actual results may differ.
 |---|---|
 | -sV | Service and version detection |
 
-<img width="470" height="78" alt="7 sn service scan " src="https://github.com/user-attachments/assets/dd0126d3-87a8-4df1-a9be-99c6b281fc36" />
+<img width="845" height="356" alt="6 sV scan " src="https://github.com/user-attachments/assets/0aa30e99-958e-4aee-a021-430a5c569f76" />
 
-<img width="845" height="356" alt="6 sV scan " src="https://github.com/user-attachments/assets/0642ce91-401c-48a7-ba14-3458606c6c9b" />
+<img width="470" height="78" alt="7 sn service scan " src="https://github.com/user-attachments/assets/b26a0689-214d-4a63-987d-73f28011097c" />
 
 ## 8. Operating System Detection
 
@@ -95,9 +94,9 @@ These are common examples; actual results may differ.
 
 **Purpose:** To estimate the target operating system
 
-<img width="848" height="338" alt="8 O scan" src="https://github.com/user-attachments/assets/68fdb3cf-f153-40e9-af0e-517d45926092" />
+<img width="848" height="338" alt="8 O scan" src="https://github.com/user-attachments/assets/e60ab1f7-22f9-4c5c-8f77-e855c5207706" />
 
-<img width="461" height="74" alt="9 sn os " src="https://github.com/user-attachments/assets/49c3f45b-ad0b-4649-943b-56ea9428c7dc" />
+<img width="461" height="74" alt="9 sn os " src="https://github.com/user-attachments/assets/102cc2b7-ab93-4dd8-af72-7a85a4708f5f" />
 
 ## 9. Vulnerability Scanning Using NSE
 
