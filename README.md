@@ -44,7 +44,6 @@ Purpose: To check whether the target host is active.
 
 <img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/2b11f537-d3d8-407a-951d-54e38f0532ce" />
 
-
 <img width="418" height="91" alt="3 host-discovery" src="https://github.com/user-attachments/assets/39620310-ded4-4ffe-bb4e-811190d2e2da" />
 
 ## 6. Port Scanning
