@@ -15,3 +15,14 @@ The main purpose of this project is to gain practical knowledge of network scann
 - To perform vulnerability scanning.
 - To analyze scan results.
 
+ ## Tools and Technologies Used
+## 3. Tools and Technologies Used
+
+| Tool | Purpose |
+|---|---|
+| Kali Linux | Scanning machine |
+| Nmap | Network scanning |
+| Metasploitable 2 | Lab target |
+| VMware | Virtual machine environment |
+| Terminal | Execute commands |
+
