@@ -42,9 +42,9 @@ The main purpose of this project is to gain practical knowledge of network scann
 
 **Purpose:** To check whether the target host is active.
 
-<img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/382bb1da-4c6b-4840-a8e6-6d30ca04e022" />
+<img width="432" height="153" alt="2 nmap-sn" src="https://github.com/user-attachments/assets/c1ece0bb-4620-4270-91ae-373e2164c304" />
 
-<img width="418" height="91" alt="3 host-discovery" src="https://github.com/user-attachments/assets/21a28384-5209-4df8-95c8-3fbd2f666a05" />
+<img width="418" height="91" alt="3 host-discovery" src="https://github.com/user-attachments/assets/9d6146d5-3291-4631-ab34-179293835488" />
 
 ## 6. Port Scanning
 
