@@ -76,8 +76,7 @@ These are common examples; actual results may differ.
 
 **Command:**
 
-`nmap -sV 192.168.91<img width="845" height="356" alt="6 sV scan " src="https://github.com/user-attachments/assets/c93cfc3e-125c-4051-aaf1-bfe17d6ea8e0" />
-.129`
+`nmap -sV 192.168.91.129`
 
 **Purpose:** To identify running services and their versions.
 
@@ -141,12 +140,12 @@ These are common examples; actual results may differ.
 
 | Scan Type | Command | Purpose |
 |---|---|---|
-| Host Discovery | `nmap -sn 192.168.72.130` | Check host availability |
-| Port Scanning | `nmap -p- 192.168.72.130` | Find open TCP ports |
-| Service Detection | `nmap -sV 192.168.72.130` | Detect services and versions |
-| OS Detection | `nmap -O 192.168.72.130` | Estimate operating system |
-| Vulnerability Scan | `nmap --script vuln 192.168.72.130` | Check potential vulnerabilities |
-| Aggressive Scan | `nmap -A 192.168.72.130` | Gather detailed information |
+| Host Discovery | `nmap -sn 192.168.91.129` | Check host availability |
+| Port Scanning | `nmap -p- 192.168.91.129` | Find open TCP ports |
+| Service Detection | `nmap -sV 192.168.91.129` | Detect services and versions |
+| OS Detection | `nmap -O 192.168.91.129` | Estimate operating system |
+| Vulnerability Scan | `nmap --script vuln 192.168.91.129` | Check potential vulnerabilities |
+| Aggressive Scan | `nmap -A 192.168.91.129` | Gather detailed information |
 
 ## 12. Results and Findings
 
